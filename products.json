@@ -1,0 +1,32 @@
+[
+  {
+    "id":"p1",
+    "name":"Vintage Denim Jacket",
+    "price":45,
+    "vendor":"Thrift Haven",
+    "category":"Clothes",
+    "condition":"Used - Like New",
+    "image":"/assets/images/vintage-denim.jpg",
+    "description":"Classic denim jacket."
+  },
+  {
+    "id":"p2",
+    "name":"Classic Leather Boots",
+    "price":60,
+    "vendor":"Vintage Finds",
+    "category":"Shoes",
+    "condition":"Used - Good",
+    "image":"/assets/images/leather-boots.jpg",
+    "description":"Comfortable leather boots."
+  },
+  {
+    "id":"p3",
+    "name":"Handmade Ceramic Vase",
+    "price":25,
+    "vendor":"Reloved Goods",
+    "category":"Household",
+    "condition":"Used - Like New",
+    "image":"/assets/images/ceramic-vase.jpg",
+    "description":"Decorative vase."
+  }
+]
